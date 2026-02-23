@@ -68,7 +68,11 @@ Libraries/Tools: TensorFlow, PyTorch, OpenAI APIs.
 - Start with fundamentals before advanced technologies like AI, cloud computing, or DevOps.
 
 ### Compare outputs and note differences.
+- The first question was simple and direct, so the answer was short and straight to the point. It only required basic information.
 
+- The second question was broader and open-ended, so the answer was longer and more detailed. It explained roles, abilities, and other points clearly.
+
+- The model adjusts its response depending on how specific or detailed the question is
 
 
 

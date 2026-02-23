@@ -18,7 +18,7 @@ Technology can be grouped into different categories depending on its use:
 - Network Technology
 - Robotics Technology
 - Cybersecurity Technology
-### 2. Refine it step by step into a clear instruction, e.g.,
+### 2. Refine it step by step into a clear instruction, e.g.
  **Refined prompts into a clear Instruction**
 1. List and explain the types of technology in Software Engineering.
 2. Which of them is more important to a software engineer and why?
@@ -148,3 +148,18 @@ Temperature 0.9 → Creative and diverse answers
 Top-p 0.5 → Controlled but flexible answers
 Top-p 1 → Broadest and most inclusive output
 
+## 3.Record how the style, randomness, and focus of responses change.
+### Analysis of the vague prompt based on O.2 and 0.9 temperature, top-p 0.5 and top-p 0.1**
+**Vague prompt - "List the types of "Technology"**
+When the parameters change, the way the model answers also changes. With a low temperature like 0.2, the response is usually clear, structured, and focused on common ideas. It stays close to standard information and feels more predictable.
+
+When the temperature is higher, like 0.9, the answer becomes more creative and open. It may include broader ideas and sometimes less common classifications because there is more randomness.
+
+For Top-p 0.5, the response feels balanced. It only picks the most likely words but still allows a little variation. With Top-p 1, the output becomes more flexible and includes a wider range of possible ideas.
+
+In general, lower values make the answer more focused and direct, while higher values increase creativity and variation.
+
+### Analysis of the *Refined prompts into a clear Instruction prompt based on O.2 and 0.9 temperature, top-p 0.5 and top-p 0.1**
+1. List and explain the types of technology in Software Engineering.
+2. Which of them is more important to a software engineer and why?
+3. Which one should a beginner software engineer start with?

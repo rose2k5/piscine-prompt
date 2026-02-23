@@ -82,3 +82,69 @@ The second question focused on software engineering, which made the response mor
 The third question went a step further by asking about importance, so it built on the second question and allowed for deeper explanation and reasoning.
 
 Overall, as the questions became more focused and connected, the answers became deeper and more meaningful.
+
+## Exercise 3: Parameter Experimentation
+**-Objective: Understand how parameters affect output diversity.**
+### Using the same prompt with temperature = 0.2 and then with temperature = 0.9.
+**-Temperature = 0.2 (Low Randomness – Structured and Factual)**
+- Low temperature produces structured and standard answers.
+- Types of Technology:
+- Information Technology (IT)
+- Communication Technology
+- Medical Technology
+- Educational Technology
+- Industrial Technology
+- Agricultural Technology
+- Transportation Technology
+- Energy Technology
+
+**-Temperature = 0.9 (High Randomness – Creative and Varied)**
+- High temperature generates broader and more diverse classifications.
+- Types of Technology:
+- Digital Technology
+- Artificial Intelligence Technology
+- Biotechnology
+- Blockchain Technology
+- Cloud Technology
+- Green Technology
+- Space Technology
+- Robotics Technology
+- Smart Technology
+- Cybersecurity Technology
+
+**- Repeat with different top-p values (e.g., 0.5 vs 1).**
+**-Model Response (ChatGPT)**
+**-Top-p = 0.5 (Balanced Output)**
+Top-p 0.5 limits responses to the most probable terms while allowing slight variation.
+- Types of Technology:
+- Information and Communication Technology (ICT)
+- Medical Technology
+- Educational Technology
+- Industrial Technology
+- Agricultural Technology
+- Energy Technology
+- Transportation Technology
+
+**-Top-p = 1 (Maximum Flexibility – Broad Output)**
+- Top-p 1 allows full probability distribution, producing the widest classification.
+- Types of Technology:
+- Information Technology
+- Artificial Intelligence Technology
+- Robotics Technology
+- Biotechnology
+- Cloud Computing Technology
+- Blockchain Technology
+- Cybersecurity Technology
+- Agricultural Technology
+- Transportation Technology
+- Space Technology
+- Green Technology
+- Internet of Things (IoT) Technology
+-Quantum Computing Technology
+
+**-Simple Explanation**
+Temperature 0.2 → Predictable and standard answers
+Temperature 0.9 → Creative and diverse answers
+Top-p 0.5 → Controlled but flexible answers
+Top-p 1 → Broadest and most inclusive output
+

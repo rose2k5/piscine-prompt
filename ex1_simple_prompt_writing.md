@@ -31,11 +31,11 @@ If you want, I can also tell you how I work behind the scenes in simple terms �
 Do you want the technical version or the simple version explained deeper?
 
 ### 3 Compare how the model answers each type.
-The first question was very brief but in the second question the model breaks down the second question in details.
+- The first question was very brief but in the second question the model breaks down the second question in details.
 
-The first question, “Who are you?”, got a short and direct answer because it only asks for basic identification. It doesn’t require much explanation, so the response was simple and to the point.
+- The first question, “Who are you?”, got a short and direct answer because it only asks for basic identification. It doesn’t require much explanation, so the response was simple and to the point.
 
-The second question, “Tell me about yourself?”, received a more detailed answer because it is broader and open-ended. It invites the model to explain its role, abilities, and limitations, which naturally leads to a longer response.
+- The second question, “Tell me about yourself?”, received a more detailed answer because it is broader and open-ended. It invites the model to explain its role, abilities, and limitations, which naturally leads to a longer response.
 
-The difference happens because the model adjusts its answers based on how the question is asked and how much detail it seems to require.
+- The difference happens because the model adjusts its answers based on how the question is asked and how much detail it seems to require.
 

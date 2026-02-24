@@ -53,7 +53,10 @@ Top-p 1 → Broadest and most inclusive output.
 
 
 ### 3. Record how the style, randomness, and focus of responses change.
-- The response at temperature 0.9 has high randomness. It is broader, more expressive, and less focused. It gives more detailed explanations and includes more ideas.
-- The response at temperature 0.2 has low randomness. It is direct, structured, and focused. It is usually shorter and less detailed.
-- The response at top-p 0.5 is selective and controlled. It only includes the most relevant points and stays focused.
-- The response at top-p 1 is more open and detailed. It includes more ideas and expands the explanation, making it more elaborate.
+After I compare the responses of the Model based on different parameter, the following were my observation.
+### Respones with Temperature 0.9 and 0.5
+-  I observed that the AI reply With reference to temperature 0.9, is broader, more expressive, less focused and has high randomness. Also, It gives more detailed explanations and ideas. 
+while, with reference to temperature 0.2, it gives a low randomness, shorter, direct, focused  and less detailed response.
+
+### Responses with reference top-p 0.5 and top-p 1
+- Futhermore, I noticed that with reference to top-p 0.5, the Model's reply is quite selective, brief, focused and it includes only the most relevant points while Its response at top-p 1 is more elabrate, open, detailed explanation and has more ideas.

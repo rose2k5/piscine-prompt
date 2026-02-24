@@ -59,6 +59,7 @@ Used to build smart applications that learn from data.
 Libraries/Tools: TensorFlow, PyTorch, OpenAI APIs.
 
 2. Which one should a beginner software engineer start with?
+
 **Model Response(ChatGPT)**
 - A beginner should start with:
 - Programming Basics (Learn one language first — Python or JavaScript is recommended)
@@ -68,11 +69,11 @@ Libraries/Tools: TensorFlow, PyTorch, OpenAI APIs.
 - Start with fundamentals before advanced technologies like AI, cloud computing, or DevOps.
 
 ### Compare outputs and note differences.
-- The first question was simple and direct, so the answer was short and straight to the point. It only required basic information.
+- When I compared the first prompt which was simple and direct with the second one, I noticed the Model's output for the the first question was short, not detailed, direct and straight to the point since the question was not narrowed to a particular topic. while
 
-- The second question was broader and open-ended, so the answer was longer and more detailed. It explained roles, abilities, and other points clearly.
+- The  model response to the second question which was broader, open-ended and centers on a particular subject matter, encourages the Model to provide a longer, more detailed and well explained answers.
 
-- The model adjusts its response depending on how specific or detailed the question is
+- Futhermore, I observed the difference between the two prompts was how the Model ajusted its reply to an instruction and depends on whether the question that is being asked is specific, detailed, narrowed and open-ended.
 
 
 

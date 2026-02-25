@@ -24,8 +24,8 @@ This answer is clear, focused, and only includes the main categories.
 
 ### Simple Explanation:
 
-Temperature 0.2 → Predictable and standard answers
-Temperature 0.9 → Creative and diverse answers
+- Temperature 0.2 → Predictable and standard answers
+- Temperature 0.9 → Creative and diverse answers
 
 
 ## 2. Testing the Model response with top-p values  of 0.5 vs 1
@@ -43,16 +43,15 @@ Software Engineering involves programming technologies, database systems, networ
 This version allows many more ideas to appear in the answer.
 
 ### Simple Explanation
-Top-p 0.5 → Controlled but flexible answers.
-Top-p 1 → Broadest and most inclusive output.
+- Top-p 0.5 → Controlled but flexible answers.
+- Top-p 1 → Broadest and most inclusive output.
 
 ### 3. Comparing the Model Response:
-
-After I compare the responses of the Model based on different parameter, the following were my observation.
-
-I observed that the AI reply With reference to temperature 0.9, is broader, more expressive, less focused and has high randomness. 
+After comparing all the Model responses, I observed that the AI reply With reference to temperature 0.9 is broader, more expressive, less focused and has high randomness. 
 
 Also, It gives more detailed explanations and ideas. while, with reference to temperature 0.2, it gives a low randomness, shorter, direct, focused  and less detailed response.
 
 Futhermore, I noticed that with reference to 
 top-p 0.5, the Model's reply is quite selective, brief, focused and it includes only the most relevant points while Its response at top-p 1 is more elabrate, open, detailed explanation and has more ideas.
+
+

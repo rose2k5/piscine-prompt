@@ -2,15 +2,16 @@
 
 ### 1.  A Direct instruction prompt
 - “Who are you?.”
-**Model response (ChatGPT)**
+
+### Model response: 
+
 I’m ChatGPT — an AI assistant created to answer questions, explain concepts, help with learning, writing, coding, problem-solving, and more.
 
 Think of me as a digital assistant you can ask for explanations, guidance, brainstorming, or support with assignments and projects.
-
 What would you like help with today? 
 
-### 2. Write a question style prompt 
-- “Tell me about yourself?”.
+### 2. Style prompt 
+“Tell me about yourself?”.
 
 I’m an AI language model created to understand and generate human-like text based on the questions and instructions you give me.
 
@@ -31,11 +32,9 @@ What I’m not:
 Do you want the technical version or the simple version explained deeper?
 
 ### 3 Compare how the model answers each type.
-- I read the model response for the first and second response using two different prompt, I observed that he model adjusts its answers based on how the question is asked and how much detail it seems to be required.
+I read the model response for the first and second response using two different prompt, I observed that he model adjusts its answers based on how the question is asked and how much detail it seems to be required.
 
-- For the first prompt, **"who are you?"** I noticed that the model's output was very brief, simple, direct and not detailed since the prompt used does not require much explanations. 
-
--While for the second prompt **“Tell me about yourself?”,** I observed that the model provided a more detailed, broader and open-ended answer since the prompt used encourages the model to explain its role, abilities, and limitations, which naturally leads to an eleborate response.
+Also, For the first prompt, **"who are you?"** I noticed that the model's output was very brief, simple, direct and not detailed since the prompt used does not require much explanations. While for the second prompt **“Tell me about yourself?”,** I observed that the model provided a more detailed, broader and open-ended answer since the prompt used encourages the model to explain its role, abilities, and limitations, which naturally leads to an eleborate response.
 
 
 
